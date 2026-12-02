@@ -8,8 +8,11 @@ function renderLayout({
   zhDict = {},
   footerHtml,
   extraScripts = "",
-  bodyClass = ""
+  bodyClass = "",
+  canonicalPath = "/",
+  ogType = "website"
 }) {
+  const canonicalUrl = `https://ichuan.me${canonicalPath}`;
   const navItems = [
     { key: "home", href: "/", label: "Home", i18n: "nav.home" },
     { key: "blog", href: "/blog/", label: "Blog", i18n: "nav.blog" },
@@ -43,6 +46,13 @@ function renderLayout({
     } catch {}
   </script>
   <meta name="description" content="${html(description)}">
+  <link rel="canonical" href="${html(canonicalUrl)}">
+  <meta property="og:site_name" content="ichuan">
+  <meta property="og:type" content="${html(ogType)}">
+  <meta property="og:title" content="${html(title)}">
+  <meta property="og:description" content="${html(description)}">
+  <meta property="og:url" content="${html(canonicalUrl)}">
+  <meta name="twitter:card" content="summary">
   <title>${html(title)}</title>
   <link rel="alternate" type="application/rss+xml" title="ichuan RSS" href="/feed.xml">
   <link rel="icon" href="data:,">

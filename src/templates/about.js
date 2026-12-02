@@ -31,6 +31,7 @@ function renderAbout() {
     title: "About - ichuan",
     description: "About ichuan — full-stack and AI product engineer.",
     activeNav: "about",
+    canonicalPath: "/about/",
     content,
     zhDict: { ...zhCommon, ...zhAbout }
   });

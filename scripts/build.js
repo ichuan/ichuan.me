@@ -3,6 +3,7 @@ const path = require("path");
 const { parseFrontmatter } = require("../src/lib/markdown");
 const { enrichPostsWithAI } = require("../src/lib/ai");
 const { buildRss } = require("../src/lib/rss");
+const { xml } = require("../src/lib/html");
 const { renderHome } = require("../src/templates/home");
 const { renderBlogIndex, renderBlogPost } = require("../src/templates/blog");
 const { renderPortfolio } = require("../src/templates/portfolio");
@@ -84,8 +85,23 @@ async function main() {
   writeFile("portfolio/index.html", renderPortfolio());
   writeFile("about/index.html", renderAbout());
 
-  // RSS & GitHub Pages files
+  // RSS, SEO & GitHub Pages files
   writeFile("feed.xml", buildRss(posts, siteUrl));
+  const urls = [
+    { loc: `${siteUrl}/` },
+    { loc: `${siteUrl}/blog/` },
+    { loc: `${siteUrl}/portfolio/` },
+    { loc: `${siteUrl}/about/` },
+    ...posts.map((post) => ({
+      loc: `${siteUrl}/blog/${post.slug}/`,
+      lastmod: post.date || ""
+    }))
+  ];
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+    .map((u) => `  <url><loc>${xml(u.loc)}</loc>${u.lastmod ? `<lastmod>${xml(u.lastmod)}</lastmod>` : ""}</url>`)
+    .join("\n")}\n</urlset>\n`;
+  writeFile("sitemap.xml", sitemap);
+  writeFile("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`);
   writeFile("CNAME", "ichuan.me\n");
   writeFile(".nojekyll", "");
 

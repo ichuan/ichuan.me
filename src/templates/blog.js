@@ -47,6 +47,7 @@ function renderBlogIndex(posts) {
     title: "Blog - ichuan",
     description: "Engineering notes and essays by ichuan.",
     activeNav: "blog",
+    canonicalPath: "/blog/",
     content,
     zhDict: { ...zhCommon, ...zhBlog, ...postZh }
   });
@@ -90,6 +91,8 @@ function renderBlogPost(post) {
     title: `${enTitle} - ichuan`,
     description: post.summaryEn || post.summary || enTitle,
     activeNav: "blog",
+    canonicalPath: `/blog/${post.slug}/`,
+    ogType: "article",
     content,
     zhDict: {
       ...zhCommon,

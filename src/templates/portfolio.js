@@ -185,6 +185,7 @@ function renderPortfolio() {
     title: "ichuan - Full-stack / AI Product Engineer",
     description: "ichuan - full-stack and AI product engineering portfolio featuring Agent Pad.",
     activeNav: "portfolio",
+    canonicalPath: "/portfolio/",
     content,
     zhDict: { ...zhCommon, ...zhPortfolio },
     footerHtml,
