@@ -113,7 +113,7 @@ async function enrichPostsWithAI(posts, rootDir) {
   const apiKey = process.env.LLM_API_KEY || "";
   const baseUrl = process.env.LLM_BASE_URL || "https://api.openai.com/v1";
   const model = process.env.LLM_MODEL || "gpt-4o-mini";
-  const cacheFile = path.join(rootDir, ".cache", "blog-ai.json");
+  const cacheFile = path.join(rootDir, "content", "blog-ai.json");
   const cache = loadCache(cacheFile);
   let cacheDirty = false;
 

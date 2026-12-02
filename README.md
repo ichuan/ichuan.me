@@ -22,7 +22,7 @@ date: 2026-12-03
 Post content here...
 ```
 
-`tags`, `summary`, `lang`, and bilingual translation (Chinese <-> English) are optional: if `LLM_API_KEY` is configured, `npm run build` automatically generates missing tags, bilingual summaries, and the translated version (cached by content hash in `.cache/blog-ai.json`).
+`tags`, `summary`, `lang`, and bilingual translation (Chinese <-> English) are optional: if `LLM_API_KEY` is configured, `npm run build` automatically generates missing tags, bilingual summaries, and the translated version, persisting them in `content/blog-ai.json` (auto-committed by GitHub Actions).
 
 ## GitHub Actions Secrets (Optional AI Enrichment)
 
