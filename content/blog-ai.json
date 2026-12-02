@@ -1,17 +1,17 @@
 {
   "hello": {
-    "hash": "3c509f6404f97d8dfc89ee445fd80ea791976fe7f44b9cc60f7f546c9338c7f1",
+    "hash": "c61743a67fee9bad228770f18d16e66594774e48bdcb8b78718ea894ffe95eb7",
     "data": {
       "tags": [
         "blogging",
-        "personal",
+        "reflection",
         "ai",
-        "reflection"
+        "life"
       ],
-      "summary_zh": "作者回顾过往建站经历，并在 AI 时代的浪潮与不惑之年之际，分享了积极拥抱变化与保持学习的感悟。",
-      "summary_en": "The author reflects on past blogging experiences and shares insights on embracing AI and living purposefully at forty.",
+      "summary_zh": "重启个人博客，记录步入不惑之年在AI时代保持学习、驾驭新技术与认真生活的心境。",
+      "summary_en": "I'm starting a new personal blog to reflect on navigating the AI era past forty while staying adaptable, learning constantly, and embracing life.",
       "translated_title": "Hello, ichuan.me",
-      "translated_body": "I've built many personal websites in the past: Baidu Hi, [wordpress.com](https://web.archive.org/web/20120121014018/http://hichuan.wordpress.com/), and a [self-built djblog](https://web.archive.org/web/20191208113322/https://ichuan.net/), but none of them lasted for various reasons.\n\nIn the AI era, we \"artisans\" who practice old-school programming are the first on the chopping block. But we can't just sit around and wait for the end. We must follow the trend of the times, learning to tame and harness AI to serve our needs.\n\nLife lasts only a few short decades, and more than half has already slipped by. They say at forty one has no more doubts, yet I've always been a late bloomer. Moving forward, I hope to stay optimistic, adaptable, and self-disciplined, express myself better, cherish time and family, and realize my own value.\n\nMay our spirits grow stronger with age. Keep a learner's mindset—let's encourage each other."
+      "translated_body": "I've built quite a few personal websites over the years—Baidu Hi, [wordpress.com](https://web.archive.org/web/20120121014018/http://hichuan.wordpress.com/), and [a self-hosted djblog](https://web.archive.org/web/20191208113322/https://ichuan.net/)—none of which lasted, for one reason or another.\n\nIn this era of AI, artisanal coders like us doing things the old-fashioned way are taking the brunt of the impact, facing obsolescence. But we can't just sit here waiting for the inevitable. We must ride the wave, tame and harness AI to work for us.\n\nLife is short, just a few decades, and more than half of mine is already behind me. They say \"at forty, one has no doubts,\" yet I always seem late to the realization. Moving forward, I hope to stay optimistic, adaptable, and disciplined, express myself better, cherish time with family, and realize my own value.\n\nStay vigorous as the years roll on, keep a learner's mindset, and let's encourage each other along the way."
     }
   }
 }
