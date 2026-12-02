@@ -1,0 +1,17 @@
+{
+  "hello": {
+    "hash": "3c509f6404f97d8dfc89ee445fd80ea791976fe7f44b9cc60f7f546c9338c7f1",
+    "data": {
+      "tags": [
+        "blogging",
+        "personal",
+        "ai",
+        "reflection"
+      ],
+      "summary_zh": "作者回顾过往建站经历，并在 AI 时代的浪潮与不惑之年之际，分享了积极拥抱变化与保持学习的感悟。",
+      "summary_en": "The author reflects on past blogging experiences and shares insights on embracing AI and living purposefully at forty.",
+      "translated_title": "Hello, ichuan.me",
+      "translated_body": "I've built many personal websites in the past: Baidu Hi, [wordpress.com](https://web.archive.org/web/20120121014018/http://hichuan.wordpress.com/), and a [self-built djblog](https://web.archive.org/web/20191208113322/https://ichuan.net/), but none of them lasted for various reasons.\n\nIn the AI era, we \"artisans\" who practice old-school programming are the first on the chopping block. But we can't just sit around and wait for the end. We must follow the trend of the times, learning to tame and harness AI to serve our needs.\n\nLife lasts only a few short decades, and more than half has already slipped by. They say at forty one has no more doubts, yet I've always been a late bloomer. Moving forward, I hope to stay optimistic, adaptable, and self-disciplined, express myself better, cherish time and family, and realize my own value.\n\nMay our spirits grow stronger with age. Keep a learner's mindset—let's encourage each other."
+    }
+  }
+}
