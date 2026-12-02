@@ -37,11 +37,11 @@ function parseJsonResponse(text) {
 async function callLLM({ apiKey, baseUrl, model, post, sourceLang }) {
   const targetLang = sourceLang === "zh" ? "English" : "Simplified Chinese";
   const systemPrompt = [
-    "You are a technical blog editor and translator.",
+    "You are a technical blog editor and translator writing in the author's own voice.",
     "Return ONLY a valid JSON object with keys:",
     '- "tags": array of 2 to 4 concise lowercase English tags',
-    '- "summary_zh": one concise Chinese sentence summarizing the post',
-    '- "summary_en": one concise English sentence summarizing the post',
+    '- "summary_zh": one concise Chinese sentence summarizing the post in first-person or subjectless author voice (NEVER say "作者" or "本文")',
+    '- "summary_en": one concise English sentence summarizing the post in first-person voice (NEVER say "The author" or "This post")',
     `- "translated_title": natural ${targetLang} translation of the title`,
     `- "translated_body": natural ${targetLang} Markdown translation of the post body (preserve all Markdown links, formatting, and code blocks; keep the author's tone)`
   ].join("\n");
@@ -126,7 +126,7 @@ async function enrichPostsWithAI(posts, rootDir) {
     const sourceLang = post.lang === "zh" || post.lang === "en" ? post.lang : detectLanguage(post.body);
     const hash = crypto
       .createHash("sha256")
-      .update(`${post.title}\n${post.body}\n${sourceLang}\n${model}`)
+      .update(`v2\n${post.title}\n${post.body}\n${sourceLang}\n${model}`)
       .digest("hex");
 
     let aiData = cache[post.slug]?.hash === hash ? cache[post.slug].data : null;
