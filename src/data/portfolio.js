@@ -19,6 +19,21 @@ const siteProjects = [
     ]
   },
   {
+    name: "VRP",
+    summary: "Your watch remembers. Wear OS + Android voice recorder with all-day voice-activity listening, automatic phone sync, 25-language transcription, full-text search, and daily recaps.",
+    stack: ["Wear OS", "Android", "Kotlin", "Python", "VAD", "ASR"],
+    shots: [
+      { label: "Overview", src: "/assets/images/vrp-feature.png", width: 1024, height: 500, alt: "VRP smartwatch voice recorder overview" },
+      { label: "Wear OS", src: "/assets/images/vrp-watch.png", width: 454, height: 454, alt: "VRP Wear OS watch app listening for voice" },
+      { label: "Transcript", src: "/assets/images/vrp-transcript.png", width: 1080, height: 1920, alt: "VRP mobile app automatic transcription view" },
+      { label: "Daily Recap", src: "/assets/images/vrp-recap.png", width: 1080, height: 1920, alt: "VRP mobile app daily recap and action items" }
+    ],
+    links: [
+      { label: "Live", href: "https://vrp.981234.xyz/" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.vrp" }
+    ]
+  },
+  {
     name: "Shadowpair",
     summary: "Public technical preview for one-to-one remote collaboration. Share screen and audio from a Windows or macOS client, and get feedback in the browser.",
     stack: ["Rust", "Swift", "H.264", "WebCodecs"],
@@ -149,8 +164,8 @@ const zhHome = {
   "link.Live": "在线访问",
   "link.Source": "源码",
   "proj.Agent Pad": "自托管浏览器工作区，用于远程运行 Claude Code、Codex、Copilot CLI 和 Antigravity。支持在一处审查 Git 改动、预览应用并安排定时任务。",
+  "proj.VRP": "让手表帮你记住这一天。Wear OS + Android 录音与回顾应用，支持全天人声检测监听、自动同步到手机、25 种语言转写、跨日期全文搜索与每日回顾。",
   "proj.VIP - Voice Input Pro": "面向 Windows 和 macOS 的极简跨平台语音输入工具，主打日常低摩擦流式听写并自动输入到当前应用。",
-  "proj.Notes": "现代笔记 Web 应用，支持富文本编辑、全文与向量搜索、分享、基于笔记的 AI 问答及生产级安全默认配置。",
   "proj.Shadowpair": "一对一远程协作公开技术预览版。支持从 Windows 或 macOS 客户端共享屏幕与音频，并在浏览器中实时协作反馈。"
 };
 
@@ -216,6 +231,7 @@ const zhPortfolio = {
   "footer.statusPrefix": "接受兼职、自由职业项目及合适的全职机会，欢迎联系：",
   "footer.note": "© ichuan · 仅展示公开项目记录。",
   "proj.Cloud Agent": "网页版 AI 软件构建工具，将产品想法转化为可运行的 Web 应用，支持规划、实时预览、文件检查与部署流程。",
+  "proj.VRP": "让手表帮你记住这一天。Wear OS + Android 录音与回顾应用，支持全天人声检测监听、自动同步到手机、25 种语言转写、跨日期全文搜索与每日回顾。",
   "proj.VIP - Voice Input Pro": "面向 Windows 和 macOS 的极简跨平台语音输入工具，主打日常低摩擦流式听写并自动输入到当前应用。",
   "proj.Notes": "现代笔记 Web 应用，支持富文本编辑、全文与向量搜索、分享、基于笔记的 AI 问答及生产级安全默认配置。",
   "proj.Portlight": "面向本地 HTTP 应用的公开 HTTPS 隧道：暴露 localhost 端口获取可分享链接，适用于预览、演示、Webhook 与 Agent 工作流。",
