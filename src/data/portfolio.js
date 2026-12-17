@@ -23,10 +23,11 @@ const siteProjects = [
     summary: "Your watch remembers. Wear OS + Android voice recorder with all-day voice-activity listening, automatic phone sync, 25-language transcription, full-text search, and daily recaps.",
     stack: ["Wear OS", "Android", "Kotlin", "Python", "VAD", "ASR"],
     shots: [
-      { label: "Overview", src: "/assets/images/vrp-feature.png", width: 1024, height: 500, alt: "VRP smartwatch voice recorder overview" },
-      { label: "Wear OS", src: "/assets/images/vrp-watch.png", width: 454, height: 454, alt: "VRP Wear OS watch app listening for voice" },
-      { label: "Transcript", src: "/assets/images/vrp-transcript.png", width: 1080, height: 1920, alt: "VRP mobile app automatic transcription view" },
-      { label: "Daily Recap", src: "/assets/images/vrp-recap.png", width: 1080, height: 1920, alt: "VRP mobile app daily recap and action items" }
+      { label: "Library", src: "/assets/images/vrp-library.png", width: 1080, height: 1920, portrait: true, alt: "VRP phone library showing synced recordings" },
+      { label: "Calendar", src: "/assets/images/vrp-calendar.png", width: 1080, height: 1920, portrait: true, alt: "VRP calendar view for browsing recordings by date" },
+      { label: "Search", src: "/assets/images/vrp-search.png", width: 1080, height: 1920, portrait: true, alt: "VRP cross-date full-text transcript search" },
+      { label: "Daily Recap", src: "/assets/images/vrp-recap.png", width: 1080, height: 1920, portrait: true, alt: "VRP daily recap with key points and action items" },
+      { label: "Wear OS", src: "/assets/images/vrp-watch.png", width: 454, height: 454, alt: "VRP Wear OS watch app listening for voice" }
     ],
     links: [
       { label: "Live", href: "https://vrp.981234.xyz/" },
