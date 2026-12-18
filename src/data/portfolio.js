@@ -19,7 +19,7 @@ const siteProjects = [
     ]
   },
   {
-    name: "VRP",
+    name: "VRP - Voice Recorder Pro",
     summary: "Your watch remembers. Wear OS + Android voice recorder with all-day voice-activity listening, automatic phone sync, 25-language transcription, full-text search, and daily recaps.",
     stack: ["Wear OS", "Android", "Kotlin", "Python", "VAD", "ASR"],
     shots: [
@@ -165,7 +165,7 @@ const zhHome = {
   "link.Live": "在线访问",
   "link.Source": "源码",
   "proj.Agent Pad": "自托管浏览器工作区，用于远程运行 Claude Code、Codex、Copilot CLI 和 Antigravity。支持在一处审查 Git 改动、预览应用并安排定时任务。",
-  "proj.VRP": "让手表帮你记住这一天。Wear OS + Android 录音与回顾应用，支持全天人声检测监听、自动同步到手机、25 种语言转写、跨日期全文搜索与每日回顾。",
+  "proj.VRP - Voice Recorder Pro": "让手表帮你记住这一天。Wear OS + Android 录音与回顾应用，支持全天人声检测监听、自动同步到手机、25 种语言转写、跨日期全文搜索与每日回顾。",
   "proj.VIP - Voice Input Pro": "面向 Windows 和 macOS 的极简跨平台语音输入工具。按住热键即可在任意应用输入，支持开箱即用的在线识别，也可按需下载本地模型实现中英文离线识别。",
   "proj.Shadowpair": "一对一远程协作公开技术预览版。支持从 Windows 或 macOS 客户端共享屏幕与音频，并在浏览器中实时协作反馈。"
 };
@@ -232,7 +232,7 @@ const zhPortfolio = {
   "footer.statusPrefix": "接受兼职、自由职业项目及合适的全职机会，欢迎联系：",
   "footer.note": "© ichuan · 仅展示公开项目记录。",
   "proj.Cloud Agent": "网页版 AI 软件构建工具，将产品想法转化为可运行的 Web 应用，支持规划、实时预览、文件检查与部署流程。",
-  "proj.VRP": "让手表帮你记住这一天。Wear OS + Android 录音与回顾应用，支持全天人声检测监听、自动同步到手机、25 种语言转写、跨日期全文搜索与每日回顾。",
+  "proj.VRP - Voice Recorder Pro": "让手表帮你记住这一天。Wear OS + Android 录音与回顾应用，支持全天人声检测监听、自动同步到手机、25 种语言转写、跨日期全文搜索与每日回顾。",
   "proj.VIP - Voice Input Pro": "面向 Windows 和 macOS 的极简跨平台语音输入工具。按住热键即可在任意应用输入，支持开箱即用的在线识别，也可按需下载本地模型实现中英文离线识别。",
   "proj.Notes": "现代笔记 Web 应用，支持富文本编辑、全文与向量搜索、分享、基于笔记的 AI 问答及生产级安全默认配置。",
   "proj.Portlight": "面向本地 HTTP 应用的公开 HTTPS 隧道：暴露 localhost 端口获取可分享链接，适用于预览、演示、Webhook 与 Agent 工作流。",

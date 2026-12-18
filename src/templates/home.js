@@ -4,7 +4,7 @@ const { siteProjects, zhCommon, zhHome } = require("../data/portfolio");
 
 function renderHome(posts) {
   const latestPosts = posts.slice(0, 3);
-  const featuredNames = ["Agent Pad", "VRP", "VIP - Voice Input Pro", "Shadowpair"];
+  const featuredNames = ["Agent Pad", "VRP - Voice Recorder Pro", "VIP - Voice Input Pro", "Shadowpair"];
   const byName = new Map(siteProjects.map((p) => [p.name, p]));
   const featured = featuredNames.map((n) => byName.get(n)).filter(Boolean);
 

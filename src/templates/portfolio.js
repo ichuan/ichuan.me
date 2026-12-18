@@ -51,7 +51,7 @@ ${project.shots?.length ? `      ${renderProjectMedia(project)}\n` : ""}      <h
 function renderPortfolio() {
   const byName = new Map(siteProjects.map((p) => [p.name, p]));
   const flagship = byName.get("Agent Pad");
-  const selectedNames = ["VRP", "Cloud Agent", "VIP - Voice Input Pro", "Shadowpair"];
+  const selectedNames = ["VRP - Voice Recorder Pro", "Cloud Agent", "VIP - Voice Input Pro", "Shadowpair"];
   const selectedProjects = selectedNames.map((n) => byName.get(n)).filter(Boolean);
   const moreProjects = siteProjects.filter(
     (p) => p.name !== "Agent Pad" && !selectedNames.includes(p.name)
